@@ -3,8 +3,8 @@
 **Transfer Qobuz playlists to Spotify**
 
 Personal little script to sync my playlists, nothing fancy.
-Sharing it because i thougt it might be useful.
-Thank you claude code for taking care of the boring part.
+Sharing it because i thougt it might be useful, if interest i can add the favorites transfer
+Thank you 'claude code' for taking care of the boring part.
 You will need a qobuz app-id, this is the difficult part but by looking at the web player login you can easily retrieve it.
 
 ## Features
