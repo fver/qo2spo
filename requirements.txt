@@ -1,0 +1,8 @@
+# Core dependencies for Qobuz to Spotify transfer
+requests>=2.31.0
+spotipy>=2.23.0
+
+# Dependencies for qexport.py (Qobuz CSV exporter)
+pandas>=2.0.0
+python-dotenv>=1.0.0
+tenacity>=8.2.0

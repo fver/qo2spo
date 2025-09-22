@@ -1,0 +1,78 @@
+# Environment variables and secrets
+.env
+.env.local
+.env.*.local
+CLAUDE.md
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Spotify authentication cache
+.cache
+.cache-*
+
+# Qobuz data dumps (debugging)
+.qobuz_dumps/
+*.json
+
+# Generated CSV files (user data)
+*.csv
+qobuz_playlists/
+out/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Log files
+*.log
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# User-specific output directories
+albums_not_found.txt
+*_not_found.txt
